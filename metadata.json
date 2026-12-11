@@ -1,0 +1,8 @@
+{
+  "name": "Meridian GEO",
+  "description": "AI Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO) implementation workbench for auditing pages, generating linked JSON-LD schemas, optimizing answer-first content, configuring llms.txt and robots.txt AI crawler policies, and probing grounded citations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
